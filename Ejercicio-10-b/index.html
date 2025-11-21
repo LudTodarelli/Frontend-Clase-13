@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario simple con checks</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+          'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      margin: 20px;
+    }
+
+    .field {
+
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .field i {
+      color: #888;
+    }
+
+    .field input {
+      width: 180px;
+      height: 28px;
+      padding: 0 5px;
+      border: 2px solid red;  
+    }
+
+    
+    .field input:valid {
+      border-color: green;
+    }
+
+    
+    .valid-icon {
+      font-weight: bold;
+      color: green;
+      opacity: 0;              
+      transition: opacity 0.2s;
+    }
+
+    
+    .field input:valid + .valid-icon {
+      opacity: 1;
+    }
+
+    button {
+      width: 120px;
+      height: 28px;
+      font-size: 12px;
+      border-radius: 4px;
+      border: 1px solid black;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <div class="field">
+      <i class="bi bi-person-fill"></i>
+      <input type="text" placeholder="Nombre de Usuario" required>
+      <span class="valid-icon">✔</span>
+    </div>
+
+    <div class="field">
+      <i class="bi bi-envelope-fill"></i>
+      <input type="email" placeholder="E-mail" required>
+      <span class="valid-icon">✔</span>
+    </div>
+
+    <div class="field">
+      <i class="bi bi-lock-fill"></i>
+      <input type="password" placeholder="Contraseña" required>
+      <span class="valid-icon">✔</span>
+    </div>
+
+    <div class="field">
+      <i class="bi bi-lock-fill"></i>
+      <input type="password" placeholder="Repetir Contraseña" required>
+      <span class="valid-icon">✔</span>
+    </div>
+
+    <button type="submit">Crear Usuario</button>
+  </form>
+
+</body>
+</html>

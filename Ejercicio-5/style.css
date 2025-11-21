@@ -1,0 +1,44 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    background-color: aqua;
+    width: 300px;
+    height: 350px;
+    border-radius: 8px;
+    margin: 40px;
+}
+
+#container img[src="/Assets/gojo.png"] {
+    border-radius: 100px;
+    position: relative;
+    left: 40px;
+    top: 20px;
+    z-index: 0;
+}
+
+#container img[src="/Assets/japon.png"] {
+    width: 50px;
+    border: solid 1px black;
+    border-radius: 4px;
+    position: relative;
+    z-index: 1;
+    top: 10px;
+
+}
+#texto {
+     font-family: 'Courier New', Courier, monospace;
+     font-size: 14px;
+     position: relative;
+     top: 40px;
+     left: 75px;
+}
+
+p {
+    padding: 5px;
+}
+
+

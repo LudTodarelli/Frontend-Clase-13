@@ -1,0 +1,66 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #57DDC5;
+}
+#container {
+    width: 100vw;
+    height: 4vw;
+    background-color: #3189C6;
+}
+
+#hamburguesa {
+    color: #82B9DC;
+    font-weight: 1050;
+    font-size: 35px;
+    position: relative;
+    top: 5px;
+    left: 5px;
+}
+
+#primero, #segundo, #tercero {
+    background-color: #EF4F43;
+    border-radius: 50px;
+    width: 15px;
+    height: 15px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 09px;
+    text-align: center;
+    padding: 2px;
+}
+
+#primero {
+    position: relative;
+    bottom: 30px;
+    left: 1080px;
+    z-index: 1;
+}
+
+#segundo {
+    position: relative;
+    bottom: 45px;
+    left: 1110px;
+    z-index: 1;
+}
+
+#tercero {
+    position: relative;
+    bottom: 60px;
+    left: 1145px;
+    z-index: 1;
+}
+
+.contenedor-iconos {
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left: 1070px;
+    bottom:75px;
+    display: flex;
+    gap: 10px;
+}
